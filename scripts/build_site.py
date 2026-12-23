@@ -193,7 +193,11 @@ def transform_chapter(ch):
         out.append(line)
         i += 1
 
-    return "\n".join(out), sections, stats
+    # 行内小图（一行里出现多张 ![]()）不会命中整行 FIG_RE，留给 Markdown。
+    # 章节页位于 docs/chapters/，这些残留的 images/... 需要补成 ../images/...（相对 docs/chapters/ 的 docs/images）。
+    text = "\n".join(out)
+    text = re.sub(r'(!\[[^\]]*\]\()images/', r'\1../images/', text)
+    return text, sections, stats
 
 
 def write_chapters(book):
