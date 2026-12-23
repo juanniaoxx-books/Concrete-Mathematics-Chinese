@@ -6,7 +6,7 @@
 
 [书库首页](https://juanniaoxx.github.io/CS-Books-Chinese/) · [开始阅读](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [完整目录](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/contents/) · [术语表](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/glossary/) · [GitHub 源码](https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese)
 
-> 用递推、和式与生成函数，把离散数学和计算机科学中的具体问题连成一体。
+> 在离散与连续之间架桥：从递推、和式到生成函数与渐近性。
 
 ## 导读
 
