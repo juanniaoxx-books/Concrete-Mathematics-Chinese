@@ -1,0 +1,20 @@
+book:
+  title: 具体数学
+  en_title: Concrete Mathematics
+  edition: 第二版
+  authors: Ronald L. Graham、Donald E. Knuth、Oren Patashnik
+  publisher: Addison-Wesley, 1994
+  site_url: https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/
+  repo: https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese
+volumes:
+  - {"no": "第1卷", zh: 正文, en: Main Text}
+chapters:
+  - {num: 1, src: c1.md, vol: 0, zh: "递推问题", en: "Recurrent Problems"}
+  - {num: 2, src: c2.md, vol: 0, zh: "和式", en: "Sums"}
+  - {num: 3, src: c3.md, vol: 0, zh: "整数函数", en: "Integer Functions"}
+  - {num: 4, src: c4.md, vol: 0, zh: "数论", en: "Number Theory"}
+  - {num: 5, src: c5.md, vol: 0, zh: "二项式系数", en: "Binomial Coefficients"}
+  - {num: 6, src: c6.md, vol: 0, zh: "特殊数", en: "Special Numbers"}
+  - {num: 7, src: c7.md, vol: 0, zh: "生成函数", en: "Generating Functions"}
+  - {num: 8, src: c8.md, vol: 0, zh: "离散概率", en: "Discrete Probability"}
+  - {num: 9, src: c9.md, vol: 0, zh: "渐近性", en: "Asymptotics"}

@@ -1,0 +1,325 @@
+en	zh	note	chapter
+absolute convergence	绝对收敛	本书主要处理绝对收敛的和	2
+absolute error	绝对误差		9
+absorption identity	吸收恒等式		5
+addition formula	加法公式	二项式系数的加法公式	5
+anti-difference	反差分	也称 summation operator（求和算子）	2
+arithmetic progression	等差数列		2
+ascent	上升	排列中 πj<πj+1 的位置	6
+associative law	结合律		2
+asymptotic	渐近的		9
+asymptotic expansion	渐近展开		9
+asymptotic formula	渐近公式		9
+asymptotic series	渐近级数		9
+asymptotically equal	渐近相等	记 f∼g，即 f/g→1	9
+asymptotics	渐近性	第九章标题；不译“渐近分析”（后者指方法或学科）	9
+basis	基础情形	归纳法的起点 n0；书中亦称 basis of induction	1
+bent line	折线	由两段半直线在一个折点相接而成的线（§1.2）	1
+Bernoulli number	伯努利数		6
+Bernoulli polynomial	伯努利多项式		7
+Bernoulli's formula	伯努利公式	幂和的伯努利公式	6
+biased	有偏的	如 biased coin：有偏硬币	8
+big O	大 O	书中也作 Big Oh	9
+big Omega	大 Ω		9
+big Theta	大 Θ		9
+binary logarithm	二进制对数	记 lg，底数为 2（§3.1）	3
+binary operation	二元运算		3
+binary representation	二进制表示		1
+binary search	二分查找		4
+binomial coefficient	二项式系数		5
+binomial convolution	二项卷积		7
+binomial distribution	二项分布		8
+binomial identity	二项式恒等式		5
+binomial number system	二项式数系		5
+binomial series	二项级数		5
+binomial theorem	二项式定理		5
+Bohl-Sierpinski-Weyl theorem	博尔–谢尔宾斯基–外尔定理	α 为无理数时 {nα} 均匀分布；§3.5	3
+bootstrapping	自举	渐近分析中先证弱估计再逐步加强的方法	9
+bound variable	约束变量	书中说指标变量 bound to the Σ 号	2
+boundary value	边界值	递推式的初值	1
+Cassini's identity	卡西尼恒等式		6
+Catalan number	卡特兰数		5
+ceiling	向上取整	记 ⌈x⌉	3
+changing the index of summation	求和指标代换	如把 k 换成 k+1	2
+Chebyshev's inequality	切比雪夫不等式		8
+Chinese remainder theorem	中国剩余定理		4
+closed form	闭式	只用固定数量的标准运算表示的公式	1
+closed interval	闭区间	书中的记号形如 [α . . β]	3
+coefficient extraction	系数提取	记 [z^n] A(z)	5
+collision	冲突	散列中的冲突	8
+combinatorial interpretation	组合解释		5
+combinatorial proof	组合证明		5
+common logarithm	常用对数	本书记 log；在 O 记号中底数不影响结果	9
+commutative law	交换律		2
+composite	合数		4
+Concrete Mathematics	具体数学	书名；原书副标题 A Foundation for Computer Science	1
+conditional convergence	条件收敛	本书不用条件收敛的精细理论	2
+conditional probability	条件概率		8
+confluent hypergeometric series	合流超几何级数		5
+congruence	同余		4
+congruence relation	同余关系		4
+continuant	连分数式	continuant，也称连项式	6
+continuant polynomial	连分数式多项式		6
+continued fraction	连分数		6
+convergence	收敛	无穷和、无穷乘积与幂级数的收敛	2
+convolution	卷积		5
+cumulant	累积量		8
+cycle	轮换	置换的轮换；图的 cycle 宜译圈	6
+cyclic shift	循环移位	特指二进制位的循环左移	1
+definite sum	定和	有限微积分中的定和，类似定积分	2
+denominator	分母		4
+derangement	错排		5
+dgf	狄利克雷生成函数（缩写）	即 Dirichlet generating function	7
+difference operator	差分算子	记 Δ，Δf(x)=f(x+1)−f(x)	2
+Dirichlet convolution	狄利克雷卷积		7
+Dirichlet generating function	狄利克雷生成函数		7
+discrepancy	偏差	§3.5 中 D(α,n) 所度量的偏差	3
+discrete probability	离散概率		8
+disk	圆盘	汉诺塔的圆盘	1
+distributive law	分配律		2
+divide and conquer	分治		3
+divides	整除	记 m 整除 n	4
+divisibility	整除性		4
+divisor	因数	也称约数	4
+Dixon's formula	狄克逊公式		5
+dominant part	主部	主导部分	9
+domino	多米诺骨牌		7
+domino tiling	多米诺铺砌		7
+double sum	二重和		2
+Dougall's identity	道格尔恒等式		5
+duplication formula	倍乘公式	如阶乘或 Gamma 函数的倍乘公式	5
+egf	指数生成函数（缩写）	即 exponential generating function	7
+elementary event	基本事件		8
+empty product	空积	约定为 1	4
+empty sum	空和	约定为 0	2
+error term	误差项		9
+Euclid numbers	欧几里得数		4
+Euclid's algorithm	欧几里得算法		4
+Euler's constant	欧拉常数	记 γ≈0.57721	6
+Euler's summation formula	欧拉求和公式	又称欧拉–麦克劳林公式	9
+Euler's theorem	欧拉定理	模 m 的欧拉定理	4
+Euler's totient function	欧拉函数	记 φ(m)；本书也称 phi function	4
+Euler-Binet formula	欧拉–比内公式	斐波那契数的闭式；Euler 先给出，Binet 重新发现	6
+Euler-Maclaurin formula	欧拉–麦克劳林公式	本书通称 Euler's summation formula	9
+Eulerian number	欧拉数	计数排列上升个数的 Eulerian number；勿与 Euler number（亦译欧拉数）混淆	6
+event	事件		8
+exactly divides	恰好整除		4
+expected value	期望值		8
+exponential generating function	指数生成函数		7
+factorial	阶乘		4
+factorial power	阶乘幂	下降与上升阶乘幂的统称	2
+falling factorial power	下降阶乘幂	记 x 的 m 次下降阶乘幂	2
+Farey series	法里数列		4
+Fermat's Little Theorem	费马小定理	书中也简称 Fermat's theorem	4
+Fibonacci number	斐波那契数		6
+Fibonacci sequence	斐波那契数列		6
+Fibonomial coefficient	斐波那契二项式系数		6
+finite calculus	有限微积分	离散的微分与积分	2
+fixed point	不动点	这里指 J(n)=n 的迭代不动点；第 8 章也指置换的不动点	1
+floor	向下取整	记 ⌊x⌋	3
+floor/ceiling recurrence	取整递推式		3
+formal power series	形式幂级数		7
+fractional part	小数部分	记 {x}=x−⌊x⌋	3
+free variable	自由变量		2
+fundamental theorem of arithmetic	算术基本定理		4
+fundamental theorem of finite calculus	有限微积分基本定理	书中称 Fundamental Theorem；若 g(x)=Δf(x)，则 Σ g(x) δx=f(b)−f(a)	2
+Fuss-Catalan number	富斯–卡特兰数		7
+Gamma function	伽马函数	记 Γ；Γ(n+1)=n!	5
+Gauss's identity	高斯恒等式		5
+Gauss's trick	高斯配对法	首尾配对求等差数列和（§1、§2.3）	2
+Gaussian hypergeometric	高斯超几何函数		5
+generalized binomial coefficient	广义二项式系数		5
+generalized binomial series	广义二项级数		5
+generalized exponential series	广义指数级数		5
+generalized factorial	广义阶乘		5
+generalized factorial power	广义阶乘幂		5
+generalized harmonic number	广义调和数		6
+generalized Stirling numbers	广义斯特林数		6
+generating function	生成函数	§5.4 首次正式定义；第 7 章系统展开	5
+geometric progression	等比数列		2
+gf	生成函数（缩写）	generating function 的缩写	7
+golden ratio	黄金比	记 φ=(1+√5)/2	6
+Gosper's algorithm	戈斯珀算法		5
+Gosper's method	戈斯珀方法	即 Gosper's algorithm	5
+Gosper-Zeilberger algorithm	戈斯珀–蔡尔伯格算法		5
+greatest common divisor	最大公约数	也称最大公因数；记 gcd	4
+half-open interval	半开区间		3
+harmonic number	调和数	记 H_n=1+1/2+…+1/n；§2.2 首次定义并命名，§6.3 系统讨论	2
+harmonic series	调和级数		2
+harmonic sum	调和和		6
+hash	散列		8
+hash function	散列函数		8
+hash table	散列表		8
+hashing	散列		8
+hierarchy	层级	§9.1 的渐近层级	9
+hypergeometric function	超几何函数		5
+hypergeometric series	超几何级数		5
+hypergeometric term	超几何项		5
+hypergeometric transformation	超几何变换		5
+identity	恒等式	一般意义；第 5 章起多指二项式恒等式	2
+indefinite sum	不定和	记 Σ g(x) δx	2
+independent random variables	独立随机变量		8
+independent residues	独立剩余		4
+index set	指标集		2
+index variable	指标变量		2
+induction	归纳步	归纳法由 n0 到 n 的推导步	1
+induction hypothesis	归纳假设		1
+infinite product	无穷乘积		2
+infinite sum	无穷和		2
+integer part	整数部分		3
+interchanging the order of summation	交换求和次序		2
+interval notation	区间记号		3
+inverse modulo m	模 m 的逆元		4
+inversion principle	反演原理		4
+Iverson bracket	艾弗森括号	[P]：命题为真时取 1，否则取 0；书中亦称 Iverson's convention	2
+joint distribution	联合分布		8
+Josephus problem	约瑟夫问题		1
+Knuth numbers	克努特数	由 §3.3 的递推式定义的数列	3
+Kronecker delta	克罗内克 δ	是艾弗森括号的特例：[k=n]	2
+Kummer's formula	库默尔公式		5
+leading term	主项	也译首项；即 dominant term	9
+least common multiple	最小公倍数	记 lcm	4
+little o	小 o	书中也作 little oh	9
+logarithmico-exponential functions	对数–指数函数类	Hardy 的 L 类	9
+lower limit	下限	求和上下限中的下限	2
+Lucas number	卢卡斯数		6
+mathematical induction	数学归纳法		1
+mean	均值	也译平均值；随机变量情形常用 expected value	8
+median	中位数		8
+mediant	中间分数	m/n 与 m′/n′ 的中间分数为 (m+m′)/(n+n′)	4
+Mersenne numbers	梅森数		4
+Mobius function	默比乌斯函数	亦拼 Möbius；记 μ(m)；本书也称 mu function	4
+mod	模	二元运算 x mod y；第 4 章转向同余关系	3
+mode	众数		8
+modular arithmetic	模算术		4
+modulus	模数	mod 运算中 mod 后面的数；第 4 章用于同余	3
+moment	矩		8
+mu function	默比乌斯函数	即 Möbius function 的 μ 函数	4
+multinomial coefficient	多项式系数		5
+multiple	倍数		4
+multiple sum	多重和		2
+multiplicative function	积性函数		4
+multiset	多重集		3
+natural logarithm	自然对数	记 ln	2
+negative binomial distribution	负二项分布		8
+normal distribution	正态分布		8
+nth difference	n 阶差分		5
+number theory	数论		4
+numerator	分子		4
+O notation	O 记号	也作 O-notation	9
+one-way equality	单向等式	O 记号中的单向等号用法	9
+open interval	开区间		3
+ordinary generating function	普通生成函数		7
+P-notation	Σ 记号（求和记号）	索引与文本层的 P 是 Σ 的误识；原书正名 Sigma-notation；勿译作 P 记号	2
+parallel summation	平行求和		5
+partial fraction expansion	部分分式展开		7
+partial hypergeometric sum	部分超几何和		5
+partial quotient	部分商	连分数的部分商	6
+partial sum	部分和		5
+partition of the positive integers	正整数划分	此处指把正整数集合分成不相交子集，不是整数分拆	3
+Pascal's triangle	帕斯卡三角形		5
+peg	柱子	汉诺塔的三根柱子	1
+permutation	排列		6
+perturbation method	扰动法	拆出一项再解方程的方法	2
+Pfaff's reflection law	普法夫反射律		5
+pgf	概率生成函数（缩写）	即 probability generating function	8
+phi function	欧拉函数	即 Euler's totient function 的 φ 函数	4
+pi function	素数计数函数	记 π(x)，表示不超过 x 的素数个数	4
+pigeonhole principle	抽屉原理	也称鸽巢原理	4
+Poisson distribution	泊松分布		8
+power series	幂级数		7
+prime	素数		4
+prime factorization	素因数分解		4
+prime number theorem	素数定理		4
+prime power	素数幂		4
+prime-exponent representation	素因子指数表示	把 n 表示为各素数指数构成的序列	4
+probability	概率		8
+probability distribution	概率分布		8
+probability generating function	概率生成函数		8
+probability space	概率空间		8
+probe	探查	散列查找中一次执行探查步骤	8
+product notation	∏ 记号（求积记号）	原书对 ∏-notation 的称呼；Q-notation 为索引与文本层对 ∏ 的误识	2
+proper term	恰当项	书中专指可写成 (5.143) 形式的项；亦见译作正常项	5
+Q-notation	∏ 记号（求积记号）	索引与文本层的 Q 是 ∏ 的误识；原书称 product notation 或 ∏-notation	2
+quotient	商		3
+radix	基数	如 radix 2 就是二进制	1
+random permutation	随机排列		8
+random variable	随机变量		8
+reciprocity law	互反律		3
+recurrence	递推式	由前面的值定义一般项的等式；本书有时也把 recurrence relation 简称为递推式	1
+recurrence relation	递推关系		1
+recursion relation	递推关系	与 recurrence relation 同义，书中仅偶尔使用	1
+reduced fraction	既约分数	也称 lowest terms	4
+reflected polynomial	反射多项式	把多项式系数反序得到的多项式	7
+relative error	相对误差		9
+relative primality	互素	也作相对素性	4
+relatively prime	互素的		4
+remainder	余数	第 3 章指除法余数；第 9 章也指渐近展开或级数的余项	3
+repertoire method	成套法	书中自创的方法名；先设带参数的线性组合，再代入特例定系数；亦见译作储备法	1
+residue	剩余		4
+residue number system	剩余数系		4
+Riemann's zeta function	黎曼 ζ 函数		6
+rising factorial power	上升阶乘幂	记 x 的 m 次上升阶乘幂	2
+rocky-road formula	崎岖路径换序公式	书中对内外层范围相关时换序公式的戏称	2
+Saalschutz's identity	萨尔斯许茨恒等式	亦拼 Saalschütz	5
+sample mean	样本均值		8
+second-order Eulerian number	二阶欧拉数		6
+sequence	序列		2
+series	级数	与 sum（和式）不同	2
+shift operator	移位算子	记 E，Ef(x)=f(x+1)	2
+Sigma-notation	Σ 记号（求和记号）	原书正名；即 Σ 记号；文本层误作 P-notation	2
+small cases	小情形	先计算小规模情形以发现规律的策略	1
+spanning tree	生成树		7
+spectrum	谱	实数 α 的谱是整数多重集；§3.2	3
+standard deviation	标准差		8
+step function	阶梯函数		3
+Stern-Brocot tree	斯特恩–布罗科特树		4
+Stirling convolution formulas	斯特林卷积公式		6
+Stirling cycle numbers	斯特林轮换数	即第一类斯特林数，本书偏好此名	6
+Stirling number	斯特林数		6
+Stirling numbers of the first kind	第一类斯特林数		6
+Stirling numbers of the second kind	第二类斯特林数		6
+Stirling polynomials	斯特林多项式		6
+Stirling subset numbers	斯特林子集数	即第二类斯特林数，本书偏好此名	6
+Stirling's approximation	斯特林近似	书中也用 Stirling's formula；§4.4 先引用，§9.5 用欧拉求和公式推出	4
+Stirling's constant	斯特林常数	斯特林近似中的常数 σ	9
+Stirling's formula	斯特林公式	与 Stirling's approximation 同义；§4.4 先引用，§9.5 推出	4
+Stirling's triangle	斯特林三角形		6
+Stirling's triangle for cycles	斯特林轮换三角形		6
+Stirling's triangle for subsets	斯特林子集三角形		6
+subfactorial	次阶乘	错排数 n<	5
+subset	子集		5
+sum	和式	也作“和”；与 summation（求和）区分	2
+summand	求和项	被求和的对象；有时译作被加项	2
+summation	求和	求和的过程；与 sum（和式）区分	2
+summation by parts	分部求和	有限微积分中的分部积分类比	2
+summation factor	求和因子	乘到递推式两边使其化为裂项和的 sn	2
+summation operator	求和算子	与反差分算子同义	2
+super generating function	超级生成函数	书中对双变量生成函数的称呼	7
+survivor	幸存者	约瑟夫问题中最后留下的人	1
+symmetry identity	对称恒等式		5
+tail inequality	尾部不等式		8
+tail-exchange method	尾项交换法	也称 trading tails	9
+tangent number	正切数		6
+telescoping sum	裂项和	也称望远镜和；书中也说 telescoping	2
+term	项		2
+term ratio	项比		5
+theta operator	θ 算子	记 ϑ，ϑ=z d/dz	5
+three-dots notation	三点记号	用 ⋯ 写和的记号	2
+tiling	铺砌		7
+totient	欧拉函数值	φ(m)；亦指 Euler's totient function	4
+Tower of Brahma	梵天塔	汉诺塔传说中 64 个金盘的版本	1
+Tower of Hanoi	汉诺塔		1
+triangular number	三角数	第 n 个三角数是 1+2+…+n	1
+trinomial coefficient	三项式系数		5
+uniform distribution	均匀分布		8
+uniformly random	均匀随机		8
+upper limit	上限	求和上下限中的上限	2
+upper negation	上指标取反		5
+V-notation	∧ 记号（最小值记号）	索引与文本层的 V 是 ∧ 的误识；见习题 2.33	2
+Vandermonde's convolution	范德蒙德卷积		5
+variance	方差		8
+Venn diagram	韦恩图		1
+Wilson's theorem	威尔逊定理		4
+Worpitzky's identity	沃尔皮茨基恒等式		6
+Zeilberger's algorithm	蔡尔伯格算法	书中亦称 Zeilberger's extension；与 Gosper 算法合称 Gosper-Zeilberger algorithm	5

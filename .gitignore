@@ -1,0 +1,15 @@
+.venv/
+site/
+work/
+__pycache__/
+*.pyc
+.DS_Store
+docs/chapters/
+docs/images/
+docs/contents.md
+docs/glossary.md
+.local/
+test.html
+test.tmp
+baidu.html
+Concrete Mathematics.pdf

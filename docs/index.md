@@ -1,0 +1,36 @@
+---
+title: 首页
+hide:
+  - navigation
+  - toc
+---
+
+<div class="cover">
+<div class="cover-mark">中 文 译 注</div>
+<h1 id="cover-title">具体数学</h1>
+<div class="cover-en">Concrete Mathematics</div>
+<div class="cover-rule"></div>
+<div class="cover-meta">
+<span>Ronald L. Graham、Donald E. Knuth、Oren Patashnik</span><span>著</span><br>
+第二版 · Addison-Wesley, 1994 · 中文译注
+</div>
+<div class="vol-grid">
+<!-- VOLUMES:START -->
+<a class="vol-card" href="chapters/ch01/"><div class="vol-no">第1卷</div><div class="vol-title">正文</div><div class="vol-en">Main Text</div><div class="vol-chap">第 1 章　递推问题<br>第 2 章　和式<br>第 3 章　整数函数<br>第 4 章　数论<br>第 5 章　二项式系数<br>第 6 章　特殊数<br>第 7 章　生成函数<br>第 8 章　离散概率<br>第 9 章　渐近性</div></a>
+<!-- VOLUMES:END -->
+</div>
+<div class="cover-stats">
+<!-- STATS:START -->
+<span><b>9</b> 章</span><span><b>0</b> 附录</span><span><b>3</b> 节</span><span><b>0.9</b> 万字</span><span><b>11</b> 幅插图</span><span><b>3</b> 张表格</span>
+<!-- STATS:END -->
+</div>
+<div class="cover-actions">
+<a class="cover-btn primary" href="chapters/ch01/">开始阅读</a>
+<a class="cover-btn" href="contents/">完整目录</a>
+<a class="cover-btn" href="glossary/">术语表</a>
+</div>
+<div class="cover-foot">
+本书译文仅供学习交流，原书版权归原作者与出版方所有。<br>
+排版：Markdown · MkDocs Material（网页）· 阅读时可用右下角 <b>A</b> 调整字号，点击插图可放大。
+</div>
+</div>
