@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -78,7 +79,17 @@ nav:
       - 第 2 章　和式: chapters/ch02.md
       - 第 3 章　整数函数: chapters/ch03.md
       - 第 4 章　数论: chapters/ch04.md
-      - 第 5 章　二项式系数: chapters/ch05.md
+      - 第 5 章　二项式系数:
+          - "章首与导读": chapters/ch05/index.md
+          - "5.1 基本恒等式": chapters/ch05/51-基本恒等式.md
+          - "5.2 基本练习": chapters/ch05/52-基本练习.md
+          - "5.3 技巧与诀窍": chapters/ch05/53-技巧与诀窍.md
+          - "5.4 生成函数": chapters/ch05/54-生成函数.md
+          - "5.5 超几何函数": chapters/ch05/55-超几何函数.md
+          - "5.6 超几何变换": chapters/ch05/56-超几何变换.md
+          - "5.7 部分超几何和": chapters/ch05/57-部分超几何和.md
+          - "5.8 机械求和": chapters/ch05/58-机械求和.md
+          - "习题": chapters/ch05/习题.md
       - 第 6 章　特殊数: chapters/ch06.md
       - 第 7 章　生成函数: chapters/ch07.md
       - 第 8 章　离散概率: chapters/ch08.md
@@ -114,4 +125,5 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
